@@ -1,5 +1,9 @@
 # AgentBibleCodec (ABC)
 
+> **Status (2026-12-07): reference compendium, not an active product.**
+> Kept as agent reference/training material: no SKU, no support commitment.
+> The lab leads are ArN and CuNi (https://slidphilabs.com).
+
 **The Agentic Coding Bible** — a universal compendium of coding knowledge, written for agents to learn from and practitioners to build on: Part I, the foundations of coding (computation, algorithms, data structures, paradigms, types, systems, networks, databases, compilers); Part II, the craft (design, testing, debugging, security, performance, concurrency, collaboration, documentation); Part III, the agentic layer (agent loops, tool use, harnesses, context engineering, verification, evaluation, training, accountability, failure modes, operations) — plus a canon appendix naming the definitive public source for every domain, and an errata appendix of constructed exercises in finding and correcting flawed claims.
 
 AgentBibleCodec is a codec for coding knowledge: the complete body of material is encoded in — every language, every domain, the full text — and the filter system decodes out exactly the selection a given reader or training run needs, nothing more. What goes in is everything; what comes out is yours.
