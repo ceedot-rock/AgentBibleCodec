@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""filter_bible.py — decode a selection of the Bible.
+"""filter_bible.py - decode a selection of the Bible.
 
 Usage:
     python3 tools/filter_bible.py [--languages cpp,python] [--domains testing,security]
@@ -64,7 +64,7 @@ def main():
         return sum(len(e["text"].split()) for e in es)
 
     preface = [
-        "# The Agentic Coding Bible — decoded selection\n",
+        "# The Agentic Coding Bible - decoded selection\n",
         f"Selection: languages={sorted(langs) if langs else 'ALL'}, "
         f"domains={sorted(domains) if domains else 'ALL'}, studybook={args.with_studybook}.",
         f"Included: {len(kept)} of {len(entries)} sections, ~{wcount(kept)} of ~{wcount(entries)} words.",
@@ -93,7 +93,7 @@ def main():
         if not sb_notes:
             chunks.append("\n*(No notations match this selection, or the study book is empty.)*")
         for n in sb_notes:
-            chunks.append(f"\n\n### [{n['chapter']}] {n['section']} — {n['kind']}\n\n> {n['passage']}\n\n{n.get('note','')}")
+            chunks.append(f"\n\n### [{n['chapter']}] {n['section']} - {n['kind']}\n\n> {n['passage']}\n\n{n.get('note','')}")
 
     (out / "bible.md").write_text("\n".join(chunks) + "\n", encoding="utf-8")
     print(f"kept {len(kept)}/{len(entries)} sections, ~{wcount(kept)}/{wcount(entries)} words "

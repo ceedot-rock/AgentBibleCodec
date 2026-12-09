@@ -5,12 +5,12 @@
   "date": "2026-10-22",
   "parts": [
     {
-      "part": "Part I — The Foundations of Coding",
+      "part": "Part I - The Foundations of Coding",
       "chapters": [
         {
           "id": "01-computation-and-computability",
-          "title": "Chapter 1 — Computation and Computability",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 1 - Computation and Computability",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "computation",
             "theory"
@@ -76,8 +76,8 @@
         },
         {
           "id": "02-algorithms-and-complexity",
-          "title": "Chapter 2 — Algorithms and Complexity",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 2 - Algorithms and Complexity",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "algorithms",
             "complexity"
@@ -143,8 +143,8 @@
         },
         {
           "id": "03-data-structures",
-          "title": "Chapter 3 — Data Structures",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 3 - Data Structures",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "data-structures",
             "algorithms"
@@ -210,8 +210,8 @@
         },
         {
           "id": "04-paradigms-and-language-design",
-          "title": "Chapter 4 — Programming Paradigms and Language Design",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 4 - Programming Paradigms and Language Design",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "paradigms",
             "language-design"
@@ -277,8 +277,8 @@
         },
         {
           "id": "05-types-and-formal-semantics",
-          "title": "Chapter 5 — Types and Formal Semantics",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 5 - Types and Formal Semantics",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "types",
             "semantics"
@@ -344,8 +344,8 @@
         },
         {
           "id": "06-operating-systems-processes-memory",
-          "title": "Chapter 6 — Operating Systems, Processes, and Memory",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 6 - Operating Systems, Processes, and Memory",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "operating-systems",
             "memory",
@@ -417,8 +417,8 @@
         },
         {
           "id": "07-networking-and-distributed-systems",
-          "title": "Chapter 7 — Networking and Distributed Systems",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 7 - Networking and Distributed Systems",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "networking",
             "distributed-systems"
@@ -484,8 +484,8 @@
         },
         {
           "id": "08-databases-and-storage",
-          "title": "Chapter 8 — Databases and Storage",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 8 - Databases and Storage",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "databases",
             "storage"
@@ -551,8 +551,8 @@
         },
         {
           "id": "09-compilers-interpreters-runtimes",
-          "title": "Chapter 9 — Compilers, Interpreters, and Runtimes",
-          "part": "Part I — The Foundations of Coding",
+          "title": "Chapter 9 - Compilers, Interpreters, and Runtimes",
+          "part": "Part I - The Foundations of Coding",
           "domains": [
             "compilers",
             "runtimes"
@@ -619,12 +619,12 @@
       ]
     },
     {
-      "part": "Part II — The Craft",
+      "part": "Part II - The Craft",
       "chapters": [
         {
           "id": "10-software-design-and-architecture",
-          "title": "Chapter 10 — Software Design and Architecture",
-          "part": "Part II — The Craft",
+          "title": "Chapter 10 - Software Design and Architecture",
+          "part": "Part II - The Craft",
           "domains": [
             "design",
             "architecture"
@@ -690,8 +690,8 @@
         },
         {
           "id": "11-testing-and-verification",
-          "title": "Chapter 11 — Testing and Verification",
-          "part": "Part II — The Craft",
+          "title": "Chapter 11 - Testing and Verification",
+          "part": "Part II - The Craft",
           "domains": [
             "testing",
             "verification"
@@ -757,8 +757,8 @@
         },
         {
           "id": "12-debugging-method",
-          "title": "Chapter 12 — Debugging Method",
-          "part": "Part II — The Craft",
+          "title": "Chapter 12 - Debugging Method",
+          "part": "Part II - The Craft",
           "domains": [
             "debugging",
             "method"
@@ -824,8 +824,8 @@
         },
         {
           "id": "13-security",
-          "title": "Chapter 13 — Security",
-          "part": "Part II — The Craft",
+          "title": "Chapter 13 - Security",
+          "part": "Part II - The Craft",
           "domains": [
             "security"
           ],
@@ -885,8 +885,8 @@
         },
         {
           "id": "14-performance-and-optimization",
-          "title": "Chapter 14 — Performance and Optimization",
-          "part": "Part II — The Craft",
+          "title": "Chapter 14 - Performance and Optimization",
+          "part": "Part II - The Craft",
           "domains": [
             "performance",
             "optimization"
@@ -952,8 +952,8 @@
         },
         {
           "id": "15-concurrency",
-          "title": "Chapter 15 — Concurrency",
-          "part": "Part II — The Craft",
+          "title": "Chapter 15 - Concurrency",
+          "part": "Part II - The Craft",
           "domains": [
             "concurrency"
           ],
@@ -1013,8 +1013,8 @@
         },
         {
           "id": "16-version-control-and-collaboration",
-          "title": "Chapter 16 — Version Control and Collaboration",
-          "part": "Part II — The Craft",
+          "title": "Chapter 16 - Version Control and Collaboration",
+          "part": "Part II - The Craft",
           "domains": [
             "version-control",
             "collaboration"
@@ -1080,8 +1080,8 @@
         },
         {
           "id": "17-documentation-and-readability",
-          "title": "Chapter 17 — Documentation and Readability",
-          "part": "Part II — The Craft",
+          "title": "Chapter 17 - Documentation and Readability",
+          "part": "Part II - The Craft",
           "domains": [
             "documentation",
             "readability"
@@ -1148,12 +1148,12 @@
       ]
     },
     {
-      "part": "Part III — The Agentic Layer",
+      "part": "Part III - The Agentic Layer",
       "chapters": [
         {
           "id": "18-agent-loops-and-tool-use",
-          "title": "Chapter 18 — Agent Loops and Tool Use",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 18 - Agent Loops and Tool Use",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "agent-loops",
             "tool-use"
@@ -1219,8 +1219,8 @@
         },
         {
           "id": "19-harness-design",
-          "title": "Chapter 19 — Harness Design",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 19 - Harness Design",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "harness-design"
           ],
@@ -1280,8 +1280,8 @@
         },
         {
           "id": "20-context-engineering",
-          "title": "Chapter 20 — Context Engineering",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 20 - Context Engineering",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "context-engineering"
           ],
@@ -1341,8 +1341,8 @@
         },
         {
           "id": "21-verification-and-selection",
-          "title": "Chapter 21 — Verification and Selection",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 21 - Verification and Selection",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "verification",
             "selection"
@@ -1408,8 +1408,8 @@
         },
         {
           "id": "22-evaluation-and-measurement",
-          "title": "Chapter 22 — Evaluation and Measurement",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 22 - Evaluation and Measurement",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "evaluation",
             "measurement"
@@ -1475,8 +1475,8 @@
         },
         {
           "id": "23-training-agents",
-          "title": "Chapter 23 — Training Agents",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 23 - Training Agents",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "training",
             "fine-tuning"
@@ -1542,8 +1542,8 @@
         },
         {
           "id": "24-mandates-receipts-accountability",
-          "title": "Chapter 24 — Mandates, Receipts, and Accountability Patterns",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 24 - Mandates, Receipts, and Accountability Patterns",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "accountability",
             "mandates",
@@ -1615,8 +1615,8 @@
         },
         {
           "id": "25-failure-modes",
-          "title": "Chapter 25 — Failure Modes of Agentic Systems",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 25 - Failure Modes of Agentic Systems",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "failure-modes",
             "reliability"
@@ -1682,8 +1682,8 @@
         },
         {
           "id": "26-operations",
-          "title": "Chapter 26 — Operations: Running Agents in Production",
-          "part": "Part III — The Agentic Layer",
+          "title": "Chapter 26 - Operations: Running Agents in Production",
+          "part": "Part III - The Agentic Layer",
           "domains": [
             "operations",
             "production"
@@ -1754,7 +1754,7 @@
       "chapters": [
         {
           "id": "27-principles-of-practice",
-          "title": "Chapter 27 — Principles of Practice",
+          "title": "Chapter 27 - Principles of Practice",
           "part": "Closing",
           "domains": [
             "principles",
@@ -1859,7 +1859,7 @@
       "chapters": [
         {
           "id": "28-appendix-a-errata-exercises",
-          "title": "Appendix A — Errata Exercises: Claims, Flaws, Corrections",
+          "title": "Appendix A - Errata Exercises: Claims, Flaws, Corrections",
           "part": "Appendices",
           "domains": [
             "critique",
@@ -1879,7 +1879,7 @@
               ]
             },
             {
-              "name": "Exercise 1 — \"Our fine-tune ran five epochs, so the model learned the task.\"",
+              "name": "Exercise 1 - \"Our fine-tune ran five epochs, so the model learned the task.\"",
               "words": 195,
               "languages": [
                 "agnostic"
@@ -1890,7 +1890,7 @@
               ]
             },
             {
-              "name": "Exercise 2 — \"The submission was confirmed — the page said 'Thank you.'\"",
+              "name": "Exercise 2 - \"The submission was confirmed - the page said 'Thank you.'\"",
               "words": 145,
               "languages": [
                 "agnostic"
@@ -1901,7 +1901,7 @@
               ]
             },
             {
-              "name": "Exercise 3 — \"The gate blocks unverified patches.\"",
+              "name": "Exercise 3 - \"The gate blocks unverified patches.\"",
               "words": 145,
               "languages": [
                 "agnostic"
@@ -1912,7 +1912,7 @@
               ]
             },
             {
-              "name": "Exercise 4 — \"The benchmark improved 50% after our change.\"",
+              "name": "Exercise 4 - \"The benchmark improved 50% after our change.\"",
               "words": 125,
               "languages": [
                 "agnostic"
@@ -1923,7 +1923,7 @@
               ]
             },
             {
-              "name": "Exercise 5 — \"Hash-chained receipts prove what the agent did.\"",
+              "name": "Exercise 5 - \"Hash-chained receipts prove what the agent did.\"",
               "words": 172,
               "languages": [
                 "agnostic"
@@ -1934,7 +1934,7 @@
               ]
             },
             {
-              "name": "Exercise 6 — \"We measured the library: recursion to depth 20,000 overflows the stack.\"",
+              "name": "Exercise 6 - \"We measured the library: recursion to depth 20,000 overflows the stack.\"",
               "words": 177,
               "languages": [
                 "agnostic"
@@ -1945,7 +1945,7 @@
               ]
             },
             {
-              "name": "Exercise 7 — \"Adding the discipline prompts didn't help, so discipline doesn't work.\"",
+              "name": "Exercise 7 - \"Adding the discipline prompts didn't help, so discipline doesn't work.\"",
               "words": 155,
               "languages": [
                 "agnostic"
@@ -1956,7 +1956,7 @@
               ]
             },
             {
-              "name": "Exercise 8 — \"Compression beat the entropy bound on our corpus.\"",
+              "name": "Exercise 8 - \"Compression beat the entropy bound on our corpus.\"",
               "words": 151,
               "languages": [
                 "agnostic"
@@ -1967,7 +1967,7 @@
               ]
             },
             {
-              "name": "Exercise 9 — \"The agent fixed the bug — all tests pass.\"",
+              "name": "Exercise 9 - \"The agent fixed the bug - all tests pass.\"",
               "words": 181,
               "languages": [
                 "agnostic"
@@ -1978,7 +1978,7 @@
               ]
             },
             {
-              "name": "Exercise 10 — \"Retries are safe — the API usually processes each request once.\"",
+              "name": "Exercise 10 - \"Retries are safe - the API usually processes each request once.\"",
               "words": 142,
               "languages": [
                 "agnostic"
@@ -1992,7 +1992,7 @@
         },
         {
           "id": "29-appendix-b-canon",
-          "title": "Appendix B — The Canon: Definitive Sources by Domain",
+          "title": "Appendix B - The Canon: Definitive Sources by Domain",
           "part": "Appendices",
           "domains": [
             "canon",
@@ -2012,7 +2012,7 @@
               ]
             },
             {
-              "name": "Part I — Foundations",
+              "name": "Part I - Foundations",
               "words": 258,
               "languages": [
                 "agnostic"
@@ -2023,7 +2023,7 @@
               ]
             },
             {
-              "name": "Part II — The Craft",
+              "name": "Part II - The Craft",
               "words": 195,
               "languages": [
                 "agnostic"
@@ -2034,7 +2034,7 @@
               ]
             },
             {
-              "name": "Part III — The Agentic Layer",
+              "name": "Part III - The Agentic Layer",
               "words": 178,
               "languages": [
                 "agnostic"
@@ -2078,7 +2078,7 @@
   "ports": [
     {
       "id": "port/concurrency--cpp",
-      "title": "Port — Concurrency · C++",
+      "title": "Port - Concurrency | C++",
       "port_of": "concurrency.core",
       "language": "cpp",
       "words": 461,
@@ -2141,7 +2141,7 @@
     },
     {
       "id": "port/concurrency--go",
-      "title": "Port — Concurrency · Go",
+      "title": "Port - Concurrency | Go",
       "port_of": "concurrency.core",
       "language": "go",
       "words": 471,
@@ -2204,7 +2204,7 @@
     },
     {
       "id": "port/concurrency--java",
-      "title": "Port — Concurrency · Java",
+      "title": "Port - Concurrency | Java",
       "port_of": "concurrency.core",
       "language": "java",
       "words": 439,
@@ -2267,7 +2267,7 @@
     },
     {
       "id": "port/concurrency--javascript",
-      "title": "Port — Concurrency · JavaScript",
+      "title": "Port - Concurrency | JavaScript",
       "port_of": "concurrency.core",
       "language": "javascript",
       "words": 457,
@@ -2330,7 +2330,7 @@
     },
     {
       "id": "port/concurrency--python",
-      "title": "Port — Concurrency · Python",
+      "title": "Port - Concurrency | Python",
       "port_of": "concurrency.core",
       "language": "python",
       "words": 389,
@@ -2393,7 +2393,7 @@
     },
     {
       "id": "port/concurrency--rust",
-      "title": "Port — Concurrency · Rust",
+      "title": "Port - Concurrency | Rust",
       "port_of": "concurrency.core",
       "language": "rust",
       "words": 453,
@@ -2456,7 +2456,7 @@
     },
     {
       "id": "port/types--cpp",
-      "title": "Port — Types · C++",
+      "title": "Port - Types | C++",
       "port_of": "types.core",
       "language": "cpp",
       "words": 378,
@@ -2519,7 +2519,7 @@
     },
     {
       "id": "port/types--go",
-      "title": "Port — Types · Go",
+      "title": "Port - Types | Go",
       "port_of": "types.core",
       "language": "go",
       "words": 457,
@@ -2582,7 +2582,7 @@
     },
     {
       "id": "port/types--java",
-      "title": "Port — Types · Java",
+      "title": "Port - Types | Java",
       "port_of": "types.core",
       "language": "java",
       "words": 440,
@@ -2645,7 +2645,7 @@
     },
     {
       "id": "port/types--javascript",
-      "title": "Port — Types · JavaScript / TypeScript",
+      "title": "Port - Types | JavaScript / TypeScript",
       "port_of": "types.core",
       "language": "javascript",
       "words": 446,
@@ -2708,7 +2708,7 @@
     },
     {
       "id": "port/types--python",
-      "title": "Port — Types · Python",
+      "title": "Port - Types | Python",
       "port_of": "types.core",
       "language": "python",
       "words": 404,
@@ -2771,7 +2771,7 @@
     },
     {
       "id": "port/types--rust",
-      "title": "Port — Types · Rust",
+      "title": "Port - Types | Rust",
       "port_of": "types.core",
       "language": "rust",
       "words": 392,

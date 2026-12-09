@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""check_ports.py — parity check for canonical ports (see PORTING.md).
+"""check_ports.py - parity check for canonical ports (see PORTING.md).
 
 Verifies, for every port in chapters/ports/:
   * its canonical section exists (chapter file + section heading);
   * its skeleton subsections are present, in the canonical order.
 And reports, for each canonical concept x major language, PRESENT or ABSENT.
-A missing port is ABSENT — never passed. Stdlib only.
+A missing port is ABSENT - never passed. Stdlib only.
 """
 import json
 import re
@@ -47,7 +47,7 @@ def main():
         canon_id, lang = m.group(1), m.group(2)
         secs = [s for s in sections_of(md)]
         if secs != SKELETON:
-            problems.append(f"{pf.name}: skeleton mismatch — found {secs}")
+            problems.append(f"{pf.name}: skeleton mismatch - found {secs}")
         ports.setdefault(canon_id, {})[lang] = pf.name
 
     print("PORT PARITY REPORT")

@@ -16,9 +16,9 @@ Who and what is affected? Since when (UTC)?
 
 ## Timeline (UTC)
 
-- HH:MM — detected:
-- HH:MM — mitigated:
-- HH:MM — resolved:
+- HH:MM - detected:
+- HH:MM - mitigated:
+- HH:MM - resolved:
 
 ## Response
 

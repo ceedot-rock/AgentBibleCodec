@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""annotate.py — the study book tool (see NOTATION.md). Stdlib only.
+"""annotate.py - the study book tool (see NOTATION.md). Stdlib only.
 
     python3 tools/annotate.py add --chapter 19-harness-design --section Substance \
         --passage "..." [--note "..."] [--kind highlight|correction|question]
@@ -20,7 +20,7 @@ MD = SB / "studybook.md"
 HEADER = ("# Study Book\n\n"
           "Personal notations routed from the Agentic Coding Bible via the notation "
           "layer (see `../NOTATION.md`). This file is generated from `notations.jsonl` "
-          "by `tools/annotate.py` — it fills as the reader notates.\n")
+          "by `tools/annotate.py` - it fills as the reader notates.\n")
 
 
 def load():
@@ -39,12 +39,12 @@ def render(notes):
     for ch in sorted(by_ch):
         chunks.append(f"\n## {ch}\n")
         for n in by_ch[ch]:
-            chunks.append(f"\n### {n['id']} · {n['section']} · {n['kind']} · {n['created']}\n")
+            chunks.append(f"\n### {n['id']} | {n['section']} | {n['kind']} | {n['created']}\n")
             chunks.append(f"\n> {n['passage']}\n")
             if n.get("note"):
                 chunks.append(f"\n{n['note']}\n")
-            chunks.append(f"\n*tags: {', '.join(n.get('languages', []))} · "
-                          f"{', '.join(n.get('domains', []))} · sha256 {n['passage_sha256'][:12]}…*\n")
+            chunks.append(f"\n*tags: {', '.join(n.get('languages', []))} | "
+                          f"{', '.join(n.get('domains', []))} | sha256 {n['passage_sha256'][:12]}...*\n")
     MD.write_text("\n".join(chunks), encoding="utf-8")
 
 
@@ -87,7 +87,7 @@ def main():
         for n in notes:
             if args.kind and n["kind"] != args.kind:
                 continue
-            print(f"{n['id']} [{n['kind']}] {n['chapter']} / {n['section']}: {n['passage'][:80]}…")
+            print(f"{n['id']} [{n['kind']}] {n['chapter']} / {n['section']}: {n['passage'][:80]}...")
         print(f"{len(notes)} notation(s) total")
     elif args.cmd == "export":
         out = Path(args.out)

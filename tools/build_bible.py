@@ -17,32 +17,32 @@ ROOT = Path(__file__).resolve().parent.parent
 CH = ROOT / "chapters"
 
 CHAPTER_META = {
-    "01-computation-and-computability": ("Part I — The Foundations of Coding", ["computation", "theory"]),
-    "02-algorithms-and-complexity": ("Part I — The Foundations of Coding", ["algorithms", "complexity"]),
-    "03-data-structures": ("Part I — The Foundations of Coding", ["data-structures", "algorithms"]),
-    "04-paradigms-and-language-design": ("Part I — The Foundations of Coding", ["paradigms", "language-design"]),
-    "05-types-and-formal-semantics": ("Part I — The Foundations of Coding", ["types", "semantics"]),
-    "06-operating-systems-processes-memory": ("Part I — The Foundations of Coding", ["operating-systems", "memory", "processes"]),
-    "07-networking-and-distributed-systems": ("Part I — The Foundations of Coding", ["networking", "distributed-systems"]),
-    "08-databases-and-storage": ("Part I — The Foundations of Coding", ["databases", "storage"]),
-    "09-compilers-interpreters-runtimes": ("Part I — The Foundations of Coding", ["compilers", "runtimes"]),
-    "10-software-design-and-architecture": ("Part II — The Craft", ["design", "architecture"]),
-    "11-testing-and-verification": ("Part II — The Craft", ["testing", "verification"]),
-    "12-debugging-method": ("Part II — The Craft", ["debugging", "method"]),
-    "13-security": ("Part II — The Craft", ["security"]),
-    "14-performance-and-optimization": ("Part II — The Craft", ["performance", "optimization"]),
-    "15-concurrency": ("Part II — The Craft", ["concurrency"]),
-    "16-version-control-and-collaboration": ("Part II — The Craft", ["version-control", "collaboration"]),
-    "17-documentation-and-readability": ("Part II — The Craft", ["documentation", "readability"]),
-    "18-agent-loops-and-tool-use": ("Part III — The Agentic Layer", ["agent-loops", "tool-use"]),
-    "19-harness-design": ("Part III — The Agentic Layer", ["harness-design"]),
-    "20-context-engineering": ("Part III — The Agentic Layer", ["context-engineering"]),
-    "21-verification-and-selection": ("Part III — The Agentic Layer", ["verification", "selection"]),
-    "22-evaluation-and-measurement": ("Part III — The Agentic Layer", ["evaluation", "measurement"]),
-    "23-training-agents": ("Part III — The Agentic Layer", ["training", "fine-tuning"]),
-    "24-mandates-receipts-accountability": ("Part III — The Agentic Layer", ["accountability", "mandates", "receipts"]),
-    "25-failure-modes": ("Part III — The Agentic Layer", ["failure-modes", "reliability"]),
-    "26-operations": ("Part III — The Agentic Layer", ["operations", "production"]),
+    "01-computation-and-computability": ("Part I - The Foundations of Coding", ["computation", "theory"]),
+    "02-algorithms-and-complexity": ("Part I - The Foundations of Coding", ["algorithms", "complexity"]),
+    "03-data-structures": ("Part I - The Foundations of Coding", ["data-structures", "algorithms"]),
+    "04-paradigms-and-language-design": ("Part I - The Foundations of Coding", ["paradigms", "language-design"]),
+    "05-types-and-formal-semantics": ("Part I - The Foundations of Coding", ["types", "semantics"]),
+    "06-operating-systems-processes-memory": ("Part I - The Foundations of Coding", ["operating-systems", "memory", "processes"]),
+    "07-networking-and-distributed-systems": ("Part I - The Foundations of Coding", ["networking", "distributed-systems"]),
+    "08-databases-and-storage": ("Part I - The Foundations of Coding", ["databases", "storage"]),
+    "09-compilers-interpreters-runtimes": ("Part I - The Foundations of Coding", ["compilers", "runtimes"]),
+    "10-software-design-and-architecture": ("Part II - The Craft", ["design", "architecture"]),
+    "11-testing-and-verification": ("Part II - The Craft", ["testing", "verification"]),
+    "12-debugging-method": ("Part II - The Craft", ["debugging", "method"]),
+    "13-security": ("Part II - The Craft", ["security"]),
+    "14-performance-and-optimization": ("Part II - The Craft", ["performance", "optimization"]),
+    "15-concurrency": ("Part II - The Craft", ["concurrency"]),
+    "16-version-control-and-collaboration": ("Part II - The Craft", ["version-control", "collaboration"]),
+    "17-documentation-and-readability": ("Part II - The Craft", ["documentation", "readability"]),
+    "18-agent-loops-and-tool-use": ("Part III - The Agentic Layer", ["agent-loops", "tool-use"]),
+    "19-harness-design": ("Part III - The Agentic Layer", ["harness-design"]),
+    "20-context-engineering": ("Part III - The Agentic Layer", ["context-engineering"]),
+    "21-verification-and-selection": ("Part III - The Agentic Layer", ["verification", "selection"]),
+    "22-evaluation-and-measurement": ("Part III - The Agentic Layer", ["evaluation", "measurement"]),
+    "23-training-agents": ("Part III - The Agentic Layer", ["training", "fine-tuning"]),
+    "24-mandates-receipts-accountability": ("Part III - The Agentic Layer", ["accountability", "mandates", "receipts"]),
+    "25-failure-modes": ("Part III - The Agentic Layer", ["failure-modes", "reliability"]),
+    "26-operations": ("Part III - The Agentic Layer", ["operations", "production"]),
     "27-principles-of-practice": ("Closing", ["principles", "practice"]),
     "28-appendix-a-errata-exercises": ("Appendices", ["critique", "errata"]),
     "29-appendix-b-canon": ("Appendices", ["canon", "bibliography"]),
@@ -85,8 +85,8 @@ def build():
     parts_map = {}
     md_chunks = [
         "# The Agentic Coding Bible\n\n"
-        "**AgentBibleCodec** — a codec for coding knowledge: everything encoded in, your selection decoded out.\n\n"
-        "v1 · 2026-10-22\n\n"
+        "**AgentBibleCodec** - a codec for coding knowledge: everything encoded in, your selection decoded out.\n\n"
+        "v1 | 2026-10-22\n\n"
         "This book is modular and filterable. The full text is the default; "
         "`tools/filter_bible.py` decodes the selection you ask for (languages, domains). "
         "See `MANIFEST.md` for structure, `PORTING.md` for the language-port protocol, "
